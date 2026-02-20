@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crypto Learning Hub | Register & Login</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html">Crypto Learning Hub</a>
+        <nav class="nav-actions" aria-label="Back navigation">
+          <a class="btn btn-secondary" href="index.html">Back Home</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container auth-page">
+      <h1>Create Account or Login</h1>
+      <p class="section-intro">
+        This page simulates front-end authentication only. No data is sent to a server.
+      </p>
+
+      <section class="auth-grid">
+        <!-- Registration simulation form -->
+        <article class="auth-card" aria-labelledby="register-title">
+          <h2 id="register-title">Register</h2>
+          <form id="register-form" class="demo-form" novalidate>
+            <label>
+              Full Name
+              <input type="text" name="name" placeholder="Jane Student" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="jane@example.com" required />
+            </label>
+            <label>
+              Password
+              <input type="password" name="password" placeholder="Minimum 6 characters" minlength="6" required />
+            </label>
+            <button type="submit" class="btn btn-primary">Register</button>
+          </form>
+        </article>
+
+        <!-- Login simulation form -->
+        <article class="auth-card" id="login" aria-labelledby="login-title">
+          <h2 id="login-title">Login</h2>
+          <form id="login-form" class="demo-form" novalidate>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="jane@example.com" required />
+            </label>
+            <label>
+              Password
+              <input type="password" name="password" placeholder="Enter your password" required />
+            </label>
+            <button type="submit" class="btn btn-primary">Login</button>
+          </form>
+        </article>
+      </section>
+    </main>
+
+    <script src="auth.js"></script>
+  </body>
+</html>
